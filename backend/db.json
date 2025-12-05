@@ -1,0 +1,203 @@
+{
+  "user": [
+    {
+      "id": "2964",
+      "image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAgICAgJCAkKCgkNDgwODRMREBARExwUFhQWFBwrGx8bGx8bKyYuJSMlLiZENS8vNUROQj5CTl9VVV93cXecnNEBCAgICAkICQoKCQ0ODA4NExEQEBETHBQWFBYUHCsbHxsbHxsrJi4lIyUuJkQ1Ly81RE5CPkJOX1VVX3dxd5yc0f/CABEIBzIQAAMBIgACEQEDEQH/xAAwAAEAAwEBAQAAAAAAAAAAAAAAAQIDBAUGAQEBAQEBAAAAAAAAAAAAAAAAAQIDBP/aAAwDAQACEAMQAAAC0WdvLVYVWFVhVYQkQkRMiqwqsKrCqwqsKrCqwqsKrCEisyISISISITK1mURFhVYVWEJFZkQkQksRYVmRCRCRCRCUIkQkQkIkQkRIAoAAAABIhIhIhIhIiQAhIhIhIhIhIhIhKISISthIhIhIhIhIhIhJISISAlACokAAAAAgKAARIAAAAAAAAY7ZRVJarEhIgkhIhMKkESIkSEwAEiJCEgCJCJBEiCSEiCSEiAEwCQCJCEwEiEiEiEiCarMiEiEiItBEyIixKyEJEJkrMiItAJISITAiRC0CLQQtBWZkrIQkCSqRCRCZKpEJCJEJEJEJDbHeyEiEiEiEiEiEiEiEiEiEiEiEgBEiJEiRYSSEiEiEiEiEiEiEiEiEiEiEiEiEiItFQmUhKWEiEisyKpWQkQkQkQkQkQkQkVWiyEytUkhIhIhIhIhIhIhIhIhIhJYSSEiEgAAAAACEgAAAAAABEiIkQlUJESAAmISIiRCRCwqkQsKpEJEJEJEJJCSwkABKFAAgAAEiUAAAAAAAAAAAAACQoAAAQAAAACgAAAABAAAAAAAWgAJiYAAAAAAAAAAAAAAAAAAAAAAAAAAAAABQAAQAAFAAAAAAAABAAGWuSwJSCSAACJiQAAKiQAAAhIAiQRMCYEoCUEgARIAiYkARIIkAAQkiUEokiUCQAgkiQRJIB",
+      "userName": "shishir dwivedi",
+      "number": "6260087052",
+      "email": "shishirdwivedi564@gmail.com",
+      "password": "1",
+      "isAdmin": true,
+      "cart": []
+    },
+    {
+      "id": "1cb3",
+      "image": "https://imgs.search.brave.com/Bj9IhaTZRHb8Wi56L-cECjmrsdTuLRObsOyGvYNSB6A/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWdk/LmFlcGxjZG4uY29t/LzM3MHgyMDgvY3cv/ZWMvMjI3MTgvTWFy/dXRpLVN1enVraS1T/d2lmdC1EemlyZS0t/Njk3ODkuanBnP3Y9/MjAxNzExMDIxNDIx/JndtPTEmcT04MA",
+      "userName": "namaste sir ",
+      "number": "",
+      "email": "shishirdwivedi564@gmail.com",
+      "password": "as",
+      "isAdmin": false,
+      "cart": []
+    }
+  ],
+  "product": [
+    {
+      "image": "https://imgs.search.brave.com/LVp7hIdz464HkbS06pL9JZtc3lyO5GrVJxg2VRO88C4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGlt/Zy5jYXJkZWtoby5j/b20vaW1hZ2VzL2Nh/cmV4dGVyaW9yaW1h/Z2VzLzYzMHg0MjAv/VG95b3RhL0ZvcnR1/bmVyLzEwOTA0LzE3/NTUwNzUwMDczNjkv/ZnJvbnQtdmlldy0x/MTguanBnP3RyPXct/NjY0",
+      "title": "legender",
+      "price": "600000",
+      "discription": "the king on car ",
+      "category": "suv car ",
+      "id": "dbb1"
+    },
+    {
+      "id": "c2a8",
+      "image": "https://imgs.search.brave.com/LVp7hIdz464HkbS06pL9JZtc3lyO5GrVJxg2VRO88C4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGlt/Zy5jYXJkZWtoby5j/b20vaW1hZ2VzL2Nh/cmV4dGVyaW9yaW1h/Z2VzLzYzMHg0MjAv/VG95b3RhL0ZvcnR1/bmVyLzEwOTA0LzE3/NTUwNzUwMDczNjkv/ZnJvbnQtdmlldy0x/MTguanBnP3RyPXct/NjY0",
+      "title": "s",
+      "price": "2",
+      "discription": "s",
+      "category": "s"
+    },
+    {
+      "id": "9813",
+      "image": "https://images.unsplash.com/photo-1607853554439-0069ec0f29b6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Ym13fGVufDB8fDB8fHww",
+      "title": "car ",
+      "price": "1767",
+      "discription": "car ",
+      "category": "car "
+    },
+    {
+      "id": "9814",
+      "image": "https://images.unsplash.com/photo-1502877338535-766e1452684a",
+      "title": "Mountain Bike",
+      "price": "2499",
+      "discription": "Premium off-road mountain bike",
+      "category": "bike"
+    },
+    {
+      "id": "9815",
+      "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f",
+      "title": "Smart Watch",
+      "price": "1999",
+      "discription": "Fitness smart watch with sensors",
+      "category": "electronics"
+    },
+    {
+      "id": "9816",
+      "image": "https://images.unsplash.com/photo-1512499617640-c2f999098c01",
+      "title": "Headphones",
+      "price": "899",
+      "discription": "Noise cancelling over-ear headphones",
+      "category": "electronics"
+    },
+    {
+      "id": "9817",
+      "image": "https://images.unsplash.com/photo-1503602642458-232111445657",
+      "title": "Sneakers",
+      "price": "1299",
+      "discription": "Comfortable running sneakers",
+      "category": "fashion"
+    },
+    {
+      "id": "9818",
+      "image": "https://images.unsplash.com/photo-1585386959984-a4155224a1d5",
+      "title": "Laptop",
+      "price": "45999",
+      "discription": "High performance laptop",
+      "category": "electronics"
+    },
+    {
+      "id": "9819",
+      "image": "https://images.unsplash.com/photo-1555617117-08b43e5f11fa",
+      "title": "Coffee Mug",
+      "price": "249",
+      "discription": "Ceramic coffee mug",
+      "category": "kitchen"
+    },
+    {
+      "id": "9820",
+      "image": "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6",
+      "title": "Wireless Mouse",
+      "price": "499",
+      "discription": "Bluetooth wireless mouse",
+      "category": "electronics"
+    },
+    {
+      "id": "9821",
+      "image": "https://images.unsplash.com/photo-1606813907291-d86efa9b6f76",
+      "title": "Office Chair",
+      "price": "3999",
+      "discription": "Comfort ergonomic office chair",
+      "category": "furniture"
+    },
+    {
+      "id": "9822",
+      "image": "https://images.unsplash.com/photo-1518544881269-14ae84b0f184",
+      "title": "Sun Glasses",
+      "price": "699",
+      "discription": "UV protection sunglasses",
+      "category": "fashion"
+    },
+    {
+      "id": "9823",
+      "image": "https://images.unsplash.com/photo-1556911220-e15b29be8cde",
+      "title": "Mixer Grinder",
+      "price": "2999",
+      "discription": "Powerful kitchen mixer",
+      "category": "kitchen"
+    },
+    {
+      "id": "9824",
+      "image": "https://images.unsplash.com/photo-1616628182507-8f52f8945a56",
+      "title": "Gaming Keyboard",
+      "price": "1899",
+      "discription": "RGB mechanical gaming keyboard",
+      "category": "electronics"
+    },
+    {
+      "id": "9825",
+      "image": "https://images.unsplash.com/photo-1581291518838-6db3a3f72bbc",
+      "title": "Jacket",
+      "price": "1599",
+      "discription": "Winter warm jacket",
+      "category": "fashion"
+    },
+    {
+      "id": "9826",
+      "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6",
+      "title": "Water Bottle",
+      "price": "349",
+      "discription": "Stainless steel water bottle",
+      "category": "accessories"
+    },
+    {
+      "id": "9827",
+      "image": "https://images.unsplash.com/photo-1580894908361-967195033d55",
+      "title": "Drone",
+      "price": "8999",
+      "discription": "Quadcopter drone with camera",
+      "category": "electronics"
+    },
+    {
+      "id": "9828",
+      "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d",
+      "title": "Sports Shoes",
+      "price": "1199",
+      "discription": "Lightweight sports shoes",
+      "category": "fashion"
+    },
+    {
+      "id": "9829",
+      "image": "https://images.unsplash.com/photo-1533228100845-08145b01de14",
+      "title": "Backpack",
+      "price": "899",
+      "discription": "Travel backpack",
+      "category": "bags"
+    },
+    {
+      "id": "9830",
+      "image": "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93",
+      "title": "Watch",
+      "price": "999",
+      "discription": "Men's analog watch",
+      "category": "fashion"
+    },
+    {
+      "id": "9831",
+      "image": "https://images.unsplash.com/photo-1589571894960-20bbe2828f6d",
+      "title": "Chair",
+      "price": "1299",
+      "discription": "Wooden modern chair",
+      "category": "furniture"
+    },
+    {
+      "id": "9832",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      "title": "Shoes",
+      "price": "1499",
+      "discription": "Casual stylish shoes",
+      "category": "fashion"
+    }
+  ],
+  "carts": []
+}
